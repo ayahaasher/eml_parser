@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; margin: 0; }
+body { font-family: 'Inter', system-ui, sans-serif; }
+
+.scroll-y::-webkit-scrollbar { width: 6px; }
+.scroll-y::-webkit-scrollbar-thumb { background: rgba(0,0,0,.15); border-radius: 3px; }
+.dark .scroll-y::-webkit-scrollbar-thumb { background: rgba(255,255,255,.18); }
+
+input[type=checkbox]:indeterminate { background-color: rgb(14 165 233); accent-color: rgb(14 165 233); }
